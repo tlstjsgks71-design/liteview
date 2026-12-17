@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiteView - 면접 전문 웹/앱 서비스</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="hamburger-menu">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+        <div class="header-center">
+            <h1 class="site-name">LiteView</h1>
+        </div>
+        <div class="header-right">
+            <div class="company-info">
+                <h2 class="company-name">MindPick</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">로그인</a></li>
+                    <li><a href="#">회원가입</a></li>
+                    <li><a href="#">마이페이지</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <aside class="sidebar">
+        <nav>
+            <ul>
+                <li><a href="#">마이페이지</a></li>
+                <li><a href="#">내 정보</a></li>
+                <li><a href="#" id="company-list-view">회사 목록보기</a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <a href="#">MindPick 소개</a>
+        </div>
+    </aside>
+
+    <main>
+        <div class="search-bar-container">
+            <input type="text" class="search-bar" placeholder="회사명, 직무 등으로 검색">
+            <button class="search-button">검색</button>
+        </div>
+
+        <section class="company-listings">
+            <h2>당신을 기다리는 회사들</h2>
+
+            <div class="category-list">
+                <div class="category-item-wrapper">
+                    <button class="category-item category-toggle">직군/직무<span class="arrow"></span></button>
+                    <div class="dropdown-content">
+                        <a href="#">서버/백엔드 개발자</a>
+                        <a href="#">프론트엔드 개발자</a>
+                        <a href="#">소프트웨어 엔지니어</a>
+                        <a href="#">안드로이드 개발자</a>
+                        <a href="#">iOS 개발자</a>
+                        <a href="#">데이터 사이언티스트</a>
+                        <a href="#">UI/UX 디자이너</a>
+                        <a href="#">프로덕트 매니저</a>
+                        <a href="#">마케터</a>
+                    </div>
+                </div>
+                <div class="category-item-wrapper">
+                    <button class="category-item category-toggle">경력<span class="arrow"></span></button>
+                    <div class="dropdown-content">
+                        <a href="#">신입</a>
+                        <a href="#">주니어 (1~3년)</a>
+                        <a href="#">미들 (4~6년)</a>
+                        <a href="#">시니어 (7년 이상)</a>
+                    </div>
+                </div>
+                <div class="category-item-wrapper">
+                    <button class="category-item category-toggle">연봉<span class="arrow"></span></button>
+                    <div class="dropdown-content">
+                        <a href="#">~ 4,000만원</a>
+                        <a href="#">4,000만원 ~ 6,000만원</a>
+                        <a href="#">6,000만원 ~ 8,000만원</a>
+                        <a href="#">8,000만원 ~ 1억원</a>
+                        <a href="#">1억원 이상</a>
+                    </div>
+                </div>
+                <div class="category-item-wrapper">
+                    <button class="category-item category-toggle">지역<span class="arrow"></span></button>
+                    <div class="dropdown-content">
+                        <a href="#">서울</a>
+                        <a href="#">경기</a>
+                        <a href="#">인천</a>
+                        <a href="#">강원</a>
+                        <a href="#">충청</a>
+                        <a href="#">전라</a>
+                        <a href="#">경상</a>
+                        <a href="#">제주</a>
+                        <a href="#">원격</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="company-list">
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day">D-3</span>
+                        <span class="badge region">서울 강남구</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=1" alt="Tech Innovation Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">(주)테크이노베이션</h4>
+                            <h3 class="job-title">프론트엔드 개발자</h3>
+                            <p class="salary">월 350만원 ~</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">React, 3년+</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 3개 (약 5분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 11월 25일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day urgent">오늘마감</span>
+                        <span class="badge region">원격 근무</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=2" alt="Global Solutions Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">글로벌 솔루션즈</h4>
+                            <h3 class="job-title">백엔드 엔지니어</h3>
+                            <p class="salary">연 5,000만원</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">Python, Django</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 4개 (약 7분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 11월 28일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day">D-5</span>
+                        <span class="badge region">서울 마포구</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=3" alt="Creative Studio Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">크리에이티브 스튜디오</h4>
+                            <h3 class="job-title">UI/UX 디자이너</h3>
+                            <p class="salary">월 300만원 ~</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">Figma, 포트폴리오</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 3개 (약 5분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 11월 26일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day">D-7</span>
+                        <span class="badge region">경기 성남시</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=4" alt="Future Education Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">미래 교육 재단</h4>
+                            <h3 class="job-title">교육 콘텐츠 기획자</h3>
+                            <p class="salary">연 4,500만원</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">관련 경력 2년+</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 5개 (약 10분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 12월 1일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day urgent">D-1</span>
+                        <span class="badge region">인천 송도</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=5" alt="Healthcare Innovation Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">헬스케어 이노베이션</h4>
+                            <h3 class="job-title">임상 연구원</h3>
+                            <p class="salary">월 400만원 ~</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">관련 석사 이상</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 3개 (약 5분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 12월 3일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day">D-4</span>
+                        <span class="badge region">서울 성수동</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=6" alt="Data Dream Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">데이터 드림</h4>
+                            <h3 class="job-title">데이터 분석가</h3>
+                            <p class="salary">연 6,000만원 이상</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">SQL, Python 숙련</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 4개 (약 8분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 12월 5일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day">D-6</span>
+                        <span class="badge region">서울 홍대입구</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=7" alt="Buzz Marketing Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">버즈 마케팅</h4>
+                            <h3 class="job-title">퍼포먼스 마케터</h3>
+                            <p class="salary">월 320만원 ~</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">GA4 능숙, 1년+</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 3개 (약 5분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 12월 8일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day urgent">오늘마감</span>
+                        <span class="badge region">서울 여의도</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=8" alt="Next Fintech Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">넥스트 핀테크</h4>
+                            <h3 class="job-title">B2B 영업 매니저</h3>
+                            <p class="salary">연 5,500만원</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">법인 영업 경험</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 5개 (약 10분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 11월 24일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day">D-10</span>
+                        <span class="badge region">경기 판교</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=9" alt="People First Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">피플 퍼스트</h4>
+                            <h3 class="job-title">테크 리크루터</h3>
+                            <p class="salary">월 350만원</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">IT 채용 경험 우대</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 4개 (약 8분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 12월 15일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day urgent">D-2</span>
+                        <span class="badge region">서울 성수동</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=10" alt="Urban Coffee Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">어반 커피 랩</h4>
+                            <h3 class="job-title">매장 총괄 매니저</h3>
+                            <p class="salary">연 4,000만원</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">바리스타 자격증</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 3개 (약 5분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 11월 26일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day">D-5</span>
+                        <span class="badge region">원격 근무</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=11" alt="GPT Lab Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">GPT AI 랩</h4>
+                            <h3 class="job-title">프롬프트 엔지니어</h3>
+                            <p class="salary">월 500만원 ~</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">LLM 이해도 높음</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 5개 (약 15분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 11월 30일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div class="card-header">
+                        <span class="badge d-day">D-14</span>
+                        <span class="badge region">서울 강동구</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/80/80?random=12" alt="Pixel Studio Logo">
+                        </div>
+                        <div class="company-info-text">
+                            <h4 class="company-name">스튜디오 픽셀</h4>
+                            <h3 class="job-title">3D 모션 그래픽</h3>
+                            <p class="salary">연 4,200만원</p>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div class="meta-item">
+                            <span class="label">필수 자격</span>
+                            <span class="value">C4D, AE 능숙</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">면접 난이도</span>
+                            <span class="value highlight">질문 3개 (약 6분)</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <p class="deadline">마감: 12월 20일</p>
+                        <button class="btn-start">면접 시작하기</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <div class="load-more-container">
+            <button class="btn-load-more">회사 더 보기 <span class="arrow-down">∨</span></button>
+        </div>
+
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>아직 LiteView의 회원이 아니신가요?</h2>
+                <p>복잡한 서류 없이, 당신의 바이브(Vibe)만으로 취업하세요.</p>
+                <button class="btn-signup-large">3초 만에 시작하기</button>
+            </div>
+        </section>
+  
+
+        <section class="reviews-section">
+            <h2 class="section-title">먼저 취업한 뷰이들의 이야기</h2>
+            <div class="reviews-container">
+                <div class="review-card">
+                    <div class="user-profile">
+                        <img src="https://picsum.photos/50/50?random=20" alt="User">
+                        <div>
+                            <h4>김민지 님</h4>
+                            <span>카페 매니저 합격</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"이력서 쓰는 게 막막했는데, 영상으로 제 밝은 모습을 보여줄 수 있어서 좋았어요! 3일 만에 출근했습니다."</p>
+                </div>
+                <div class="review-card">
+                    <div class="user-profile">
+                        <img src="https://picsum.photos/50/50?random=21" alt="User">
+                        <div>
+                            <h4>이준호 님</h4>
+                            <span>프론트엔드 개발자 합격</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"지방에 살아서 면접 보러 가기 힘들었는데, 집에서 편하게 코딩 질문에 답하고 합격까지 했네요."</p>
+                </div>
+                <div class="review-card">
+                    <div class="user-profile">
+                        <img src="https://picsum.photos/50/50?random=22" alt="User">
+                        <div>
+                            <h4>박서연 님</h4>
+                            <span>마케팅 인턴 합격</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"노쇼 걱정 없는 게 진짜 장점인 듯. 사장님도 제 영상을 미리 보고 좋아해주셔서 면접 분위기가 너무 좋았어요."</p>
+                </div>
+            </div>
+        </section>
+    </main> <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">LiteView</div>
+            <ul class="footer-links">
+                <li><a href="#">서비스 소개</a></li>
+                <li><a href="#">이용약관</a></li>
+                <li><a href="#">개인정보처리방침</a></li>
+                <li><a href="#">고객센터</a></li>
+            </ul>
+            <p class="copyright">© 2025 MindPick Inc. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
